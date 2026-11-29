@@ -456,6 +456,7 @@ graph TD
 - **[Decagon](https://decagon.ai)** `Commercial` — Voice, chat, and email CX agents built with continuous testing and evaluation loops.
 - **[Cognigy.AI](https://www.cognigy.com/)** `Commercial` — Enterprise conversational AI platform orchestrating contact center agent swarms and telephony pipelines.
 - **[Maven AGI](https://www.mavenagi.com)** `Commercial` — Multi-channel enterprise support agent engine with real-time knowledge synthesis.
+- **[Genaya](https://www.genaya.com)** `Commercial` `Hosted MCP` — AI receptionist that answers calls, texts and chats for service businesses, inside one app with scheduling, CRM, estimates, invoices and payments; its MCP connector works with ChatGPT and Claude. Endpoint: `https://api.genaya.com/mcp`
 
 ### 6.6. Work Management & Enterprise Ops
 - **[ServiceNow AI Agent Studio](https://www.servicenow.com)** `Commercial` — Enterprise workflow agent builder for IT service management (ITSM), HR delivery, and ops automation.
