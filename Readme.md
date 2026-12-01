@@ -437,6 +437,7 @@ graph TD
 - **[Hebbia Matrix](https://www.hebbia.ai/)** `Commercial` — Enterprise research agent analyzing thousands of financial, legal, and unstructured documents simultaneously in a spreadsheet interface.
 - **[Elicit Research Agent](https://elicit.com/)** `Commercial` — Automated literature review and scientific synthesis agent analyzing over 200 million academic papers.
 - **[Consensus](https://consensus.app/)** `Commercial` — Research agent that searches academic literature, synthesizes consensus across clinical/scientific studies, and extracts evidence.
+- **[Agon](https://github.com/AutoResearch-Factory/Agon)** `MIT` `Autonomous Research` — Claude Code plugin that runs multi-agent research loops from a bare topic to running experiments. Its 18 roles fit in 230.6 KiB of prompts, the smallest footprint among cross-disciplinary autoresearch systems, and one run went 30 days unattended.
 
 ### 6.4. Business, Finance & HR
 - **[Statsnet](https://github.com/usenetstate/statsnet-mcp)** — Background check any company in the world: registration, executives, courts and finances. Endpoint: `https://statsnet.co/mcp` · Registry: `io.github.usenetstate/statsnet`
@@ -449,6 +450,7 @@ graph TD
 - **[Enhanciar](https://enhanciar.in)** `Commercial` — Company brain that answers from Slack, Gmail, Drive, Notion and other work tools with source links, then drafts replies and tickets that wait for a person to approve.
 - **[FinRobot](https://github.com/AI4Finance-Foundation/FinRobot)** `MIT` `Quantitative Agent` — Open-source financial AI agent platform designed for quantitative analysis, equity research, algorithmic trading, and SEC filing synthesis.
 - **[Invompt](https://invompt.com/)** `Hosted MCP` `Invoicing` — Turn AI-host work into invoices you review before send — Continue as guest or OAuth via hosted MCP. Endpoint: `https://mcp.invompt.com/mcp`
+- **[AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha)** `MIT` `Alpha Mining` — The first alpha-mining agent system that combines verified artifact search with a fresh-context reviewer that reruns evaluations and can veto candidates. On WorldQuant BRAIN, 17 of 60 submissions reached SPECTACULAR, with Fitness up to 9.50 and Sharpe up to 3.48.
 
 ### 6.5. Customer Experience & Support
 - **[Intercom Fin](https://www.intercom.com/fin)** `Commercial` `Auto-Resolution` — AI customer support agent resolving user queries without human intervention across chat and email.
@@ -479,6 +481,7 @@ graph TD
 - **[Ambience Healthcare](https://www.ambiencehealthcare.com)** `Healthcare` — Operating system for AI clinical documentation, coding, and compliance workflows.
 - **[Hippocratic AI](https://www.hippocraticai.com)** `Healthcare` — Safety-focused non-diagnostic healthcare agents for patient follow-up, scheduling, and health education.
 - **[BioMistral](https://github.com/BioMistral/BioMistral)** `Apache 2.0` `Clinical LLM` — Medical-domain open LLM agent suite tailored for healthcare reasoning, clinical Q&A, and EHR integration.
+- **[AutoSR](https://github.com/AutoResearch-Factory/AutoSR)** `MIT` `Symbolic Regression` — Claude Code plugin and [web app](https://autosr.app) where proposer and reviewer agents search over research states to find equations. It exactly recovered three cp3-bench equations that 12 published symbolic regression systems could not solve.
 
 ### 6.8. Data Analytics & Mathematics
 - **[Julius AI](https://julius.ai)** `Freemium` — Interactive data science agent running Python/R scripts to analyze spreadsheets, generate charts, and build predictive models.
