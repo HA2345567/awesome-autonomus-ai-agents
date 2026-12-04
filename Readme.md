@@ -456,6 +456,7 @@ graph TD
 - **[AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha)** `MIT` `Alpha Mining` — The first alpha-mining agent system that combines verified artifact search with a fresh-context reviewer that reruns evaluations and can veto candidates. On WorldQuant BRAIN, 17 of 60 submissions reached SPECTACULAR, with Fitness up to 9.50 and Sharpe up to 3.48.
 
 ### 6.5. Customer Experience & Support
+- **[FeedLog](https://feedlog.ai/)** `MIT` `Self-hosted` — AI support agent for SaaS teams that answers questions from help articles, hands off unresolved chats to a shared inbox, and captures feature requests from support conversations.
 - **[Intercom Fin](https://www.intercom.com/fin)** `Commercial` `Auto-Resolution` — AI customer support agent resolving user queries without human intervention across chat and email.
 - **[Zendesk AI Agents](https://www.zendesk.com/service/ai/ai-agents/)** `Commercial` — Customer service agent suite with automated resolution workflows across omnichannel tickets.
 - **[Sierra](https://sierra.ai)** `Commercial` `Brand Supervisor` — Enterprise CX agent platform utilizing supervisor agent patterns to maintain brand alignment and safe execution.
