@@ -319,6 +319,7 @@ graph TD
 - **[Revenue Scout](https://revenuescout.ai/product/agents)** `Hosted MCP` `Freemium` — Remote Streamable HTTP MCP at `https://revenuescout.ai/api/mcp` for reviewing saved leads, opening source conversations, and preparing reply drafts with scoped access. Users review and post replies from their own accounts.
 - **[Creator Desk Machine Products](https://github.com/creatordeskai-prog/creator-desk-machine-products)** `MIT` `Hosted MCP` `Pay-per-call` `x402` — Remote MCP server at `https://api.creatordeskai.com/mcp` (Streamable HTTP, no auth to connect; Official MCP Registry name `com.creatordeskai/machine-products`) with web and agent-readiness tools: URL inspection, page extraction, broken-link checks, DNS lookup and agent preflight. Paid calls settle per request over x402 (USDC on Base), and some tools are free.
 - **[Eventtia MCP](https://github.com/Eventtia/connect-mcp-server)** `MIT` `Hosted MCP` `Official` — Official remote MCP server at `https://connect-mcp.eventtia.com/mcp` (Streamable HTTP, OAuth 2.1 with dynamic client registration; Official MCP Registry name `com.eventtia/connect`) with 51 tools to manage events, attendees, registrations, agendas, check-ins and payments on the Eventtia event management platform. Requires an Eventtia account; MIT covers the docs repo.
+- **[Keenable MCP](https://github.com/keenableai/keenable-mcp)** `MIT` `Hosted MCP` `Freemium` — Remote MCP server at `https://api.keenable.ai/mcp` (Streamable HTTP, `X-API-Key` from `KEENABLE_API_KEY`): `search_web_pages` returns ranked results from Keenable's own web index and `fetch_page_content` returns pages as clean markdown; 100K free requests a month with a key, and a keyless shared tier for trying it out.
 
 ---
 
@@ -456,6 +457,7 @@ graph TD
 - **[AgonAlpha](https://github.com/AutoResearch-Factory/AgonAlpha)** `MIT` `Alpha Mining` — The first alpha-mining agent system that combines verified artifact search with a fresh-context reviewer that reruns evaluations and can veto candidates. On WorldQuant BRAIN, 17 of 60 submissions reached SPECTACULAR, with Fitness up to 9.50 and Sharpe up to 3.48.
 
 ### 6.5. Customer Experience & Support
+- **[FeedLog](https://feedlog.ai/)** `MIT` `Self-hosted` — AI support agent for SaaS teams that answers questions from help articles, hands off unresolved chats to a shared inbox, and captures feature requests from support conversations.
 - **[Intercom Fin](https://www.intercom.com/fin)** `Commercial` `Auto-Resolution` — AI customer support agent resolving user queries without human intervention across chat and email.
 - **[Zendesk AI Agents](https://www.zendesk.com/service/ai/ai-agents/)** `Commercial` — Customer service agent suite with automated resolution workflows across omnichannel tickets.
 - **[Sierra](https://sierra.ai)** `Commercial` `Brand Supervisor` — Enterprise CX agent platform utilizing supervisor agent patterns to maintain brand alignment and safe execution.
