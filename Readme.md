@@ -555,6 +555,7 @@ graph TD
 - **[Regie.ai](https://www.regie.ai/)** `Commercial` — Agentic prospecting platform that monitors intent signals and dynamically generates tailored sales campaigns for revenue teams.
 - **[Qualified Piper](https://www.qualified.com/)** `Commercial` — Inbound website conversational agent that qualifies enterprise buyers in real-time and routes high-intent pipeline directly into sales calendars.
 - **[Robot Speed](https://www.robot-speed.com/mcp)** `Commercial` `MCP` — AI SEO and content automation for organic growth: keyword research, SEO audits, article generation and publishing, backlinks and AI visibility tracking, exposed as MCP tools. Endpoint: `https://www.robot-speed.com/api/mcp` (OAuth; free no-auth tools at `/api/mcp/free`) · Registry: `io.github.robot-speed/mcp`
+- **[MimikFlow](https://mimikflow.com)** `Commercial` `Autonomous SDR` `Hosted MCP` — AI SDR that finds hot leads from dated buying signals, post engagers and profile visitors, works them across LinkedIn, email and WhatsApp, builds a call list with the phone numbers it finds for the user to call, and books meetings through an AI setter; its MCP connector lets Claude or ChatGPT drive it.
 
 ### 6.17. Defense, Aerospace & National Security
 - **[Palantir AIP Agents](https://www.palantir.com/platforms/aip/)** `Commercial` `Mission Intelligence` — Governed enterprise agent orchestration platform connecting operational ontologies, mission data, and defense action workflows with strict access controls.
