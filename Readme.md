@@ -433,6 +433,7 @@ graph TD
 - **[Sqwakie](https://sqwakie.si/?utm_source=awesome-autonomus-ai-agents&utm_medium=listing)** `FSL-1.1-ALv2` `Freemium` — Peer-to-peer walkie-talkie and Mission Control dashboard for a team's Claude Code and Codex agents: live agent status, shared kanban boards, MCP tools, Sqwakie Direct or Tailscale. Free for 2 people; self-hosted on macOS Apple Silicon and Linux.
 
 - **[Kyboro](https://www.kyboro.com)** `Freemium` `Metacognition` — Autonomous AI coding platform (Desktop App, Chrome Extension, Web, and API) combining System 1/System 2 dual-process reasoning, real-time loop detection and strategy switching, Socratic pre-action filtering, and terminal, browser, and native GUI execution with GroundTruth verification across 174+ languages.
+- **[Super Agent](https://super-agent.team/)** `Freemium` `Always-On` — Hosted always-on agent that runs Claude Code or Codex on your own connected Mac or Windows machines; hand it tasks from the web, WeChat or Telegram and it keeps working while you are away.
 
 ### 6.2. DevOps, SRE & Cloud Infrastructure
 - **[Kubiya](https://www.kubiya.ai)** `Commercial` — Conversational DevOps and infrastructure automation agent executing operations across Kubernetes, Terraform, and cloud platforms.
