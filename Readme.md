@@ -12,7 +12,7 @@
 <br/>
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)&nbsp;
-[![Edition](https://img.shields.io/badge/Edition-Q4%202026%20GA-2da44e.svg?style=flat-square&logo=gitbook&logoColor=white)](#01-whats-new-right-now-q4-2026-digest)&nbsp;
+[![Edition](https://img.shields.io/badge/Edition-Q4%202026%20GA-2da44e.svg?style=flat-square&logo=gitbook&logoColor=white)](#02-the-nexum-architecture)&nbsp;
 [![Catalog Size](https://img.shields.io/badge/Catalog-1%2C200%2B%20Verified%20Tools-8250df.svg?style=flat-square&logo=databricks&logoColor=white)](#03-the-agentic-stack)&nbsp;
 [![Security Standard](https://img.shields.io/badge/Security-OWASP%20ASI%20Top%2010-cf222e.svg?style=flat-square&logo=owasp&logoColor=white)](#08-guardians-security--governance)&nbsp;
 [![License: MIT](https://img.shields.io/badge/License-MIT-0969da.svg?style=flat-square&logo=opensourceinitiative&logoColor=white)](https://opensource.org/licenses/MIT)&nbsp;
@@ -21,7 +21,7 @@
 
 <br/>
 
-[**What's New**](#01-whats-new-right-now-q4-2026-digest) &nbsp;•&nbsp; [**Architecture**](#02-the-nexum-architecture) &nbsp;•&nbsp; [**The Stack**](#03-the-agentic-stack) &nbsp;•&nbsp; [**Design Patterns**](#04-agent-reasoning--design-patterns) &nbsp;•&nbsp; [**MCP Registry**](#38-production-mcp-servers--registry) &nbsp;•&nbsp; [**Vertical Agents**](#06-vertical--industry-agents) &nbsp;•&nbsp; [**Guardians & Safety**](#08-guardians-security--governance) &nbsp;•&nbsp; [**Commerce Rails**](#09-agentic-commerce--payments-protocols) &nbsp;•&nbsp; [**Contribute**](#14-join-the-vanguard)
+[**Architecture**](#02-the-nexum-architecture) &nbsp;•&nbsp; [**The Stack**](#03-the-agentic-stack) &nbsp;•&nbsp; [**Design Patterns**](#04-agent-reasoning--design-patterns) &nbsp;•&nbsp; [**MCP Registry**](#38-production-mcp-servers--registry) &nbsp;•&nbsp; [**Vertical Agents**](#06-vertical--industry-agents) &nbsp;•&nbsp; [**Guardians & Safety**](#08-guardians-security--governance) &nbsp;•&nbsp; [**Commerce Rails**](#09-agentic-commerce--payments-protocols) &nbsp;•&nbsp; [**Contribute**](#14-join-the-vanguard)
 
 </div>
 
@@ -32,52 +32,20 @@
 
 ---
 
-## 01. What's New Right Now (Q4 2026 Digest)
+## 🔥 Trending Right Now (Live GitHub Stars & Velocity)
+*Real-time momentum across the autonomous frontier — tracking the fastest-growing open-source AI agent repositories by live GitHub star velocity.*
 
-> [!IMPORTANT]
-> **Late-2026 Ecosystem Velocity Report** — Breakthrough shifts across next-gen orchestrator models (GPT-6, Opus 5.5, Gemini 4, DeepSeek V4.1), A2A v1.0 signed Agent Cards, async MCP gateways, and deterministic agentic security standards.
+<div align="center">
 
-- **Frontier Orchestrator Models & Intelligent Routing** `GPT-6 / 6.1 (Sol)` `Claude Opus 5.5` `Gemini 4` `DeepSeek V4.1-Flash`  
-  OpenAI's GPT-6 family introduces native sub-agent orchestration; Anthropic's Claude Opus 5.5 pairs self-auditing constitutional safety with elite SWE-bench coding; Google's Gemini 4 & 3.7 Flash lead ultra-low-latency multimodal inference; DeepSeek V4.1-Flash brings open-weight frontier parity under \$1/M tokens—driving production stacks toward intelligent multi-model routers.  
-  → *Explore: [Frontier Models](#31-intelligence-frontier-models)*
+<a href="https://star-history.com/#affaan-m/ECC&deepseek-ai/deepseek-harness&NousResearch/hermes-agent&sst/opencode&firecrawl/firecrawl&DietrichGebert/ponytail&ollama/ollama&stablyai/orca&Significant-Gravitas/AutoGPT&Graphify-Labs/graphify&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=affaan-m/ECC,deepseek-ai/deepseek-harness,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,DietrichGebert/ponytail,ollama/ollama,stablyai/orca,Significant-Gravitas/AutoGPT,Graphify-Labs/graphify&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=affaan-m/ECC,deepseek-ai/deepseek-harness,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,DietrichGebert/ponytail,ollama/ollama,stablyai/orca,Significant-Gravitas/AutoGPT,Graphify-Labs/graphify&type=Date" />
+    <img alt="Trending AI Agents Star History Chart" src="https://api.star-history.com/svg?repos=affaan-m/ECC,deepseek-ai/deepseek-harness,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,DietrichGebert/ponytail,ollama/ollama,stablyai/orca,Significant-Gravitas/AutoGPT,Graphify-Labs/graphify&type=Date" />
+  </picture>
+</a>
 
-- **A2A v1.0 & Async MCP Application Layer** `Linux Foundation A2A v1.0` `Signed Agent Cards` `MCP Async Tasks` `OAuth 2.1 + DPoP`  
-  A2A v1.0 (150+ orgs) standardizes cryptographically signed Agent Cards across AWS Bedrock AgentCore and Azure AI Foundry, while MCP evolves beyond request-response into long-running async jobs, server-initiated events, and centralized gateway proxies enforcing per-agent ACLs.  
-  → *Explore: [Connectivity Protocols](#36-connectivity-protocols--standards) • [Identity & Auth](#39-agent-identity-auth--discovery)*
-
-- **Autonomous Coding Harnesses & Background Daemons** `Claude Code` `OpenAI Codex CLI` `Cursor 3` `Google Antigravity 2.0` `OS Daemons`  
-  Coding agents shift from inline autocomplete to autonomous repo-scale execution—running multi-worktree parallel workflows, terminal-native tool loops, and always-on OS background daemons that triage issues and ship PRs end-to-end.  
-  → *Explore: [Engineering & Systems](#61-engineering--systems) • [OS-Native & Background](#54-os-native--background-deep-agents)*
-
-- **Deterministic Security & Supply-Chain Defense** `NIST CAISI` `Slopsquatting Defense` `Sysdig / Endor ai-audit` `OWASP ASI Top 10`  
-  Prompt-only guardrails give way to deterministic sandboxing, lock-file pinning against LLM *slopsquatting*, repo prompt-injection defenses, and syscall-level audit trails aligned with the NIST AI Agent Standards Initiative (CAISI) and EU AI Act / DORA compliance.  
-  → *Explore: [Guardians & Safety](#08-guardians-security--governance) • [Automated Red-Teaming](#83-automated-red-teaming--adversarial-probing)*
-
-- **Agentic Commerce & Micro-Settlement Rails** `Agentic AI Foundation` `Google AP2` `Coinbase x402` `OpenAI ACP` `Stripe MPP`  
-  The Agentic AI Foundation drafts shared cryptographic identity and spending-cap standards alongside production AP2 mandates, HTTP 402 (x402) micropayments, Nano XNO feeless settlement, and Stripe MPP multi-party splits.  
-  → *Explore: [Commerce Protocols](#09-agentic-commerce--payments-protocols)*
-
-- **Vertical Agent Expansion** `PropTech & BIM/CAD` `Smart-Grid Energy` `Actuarial & Claims` `Geospatial & Defense`  
-  Vertical agent adoption accelerates beyond software and GTM into physical-world workflows—autonomous BIM/CAD permitting, smart-grid energy forecasting, UAV/geospatial intelligence, and automated insurance claims adjudication.  
-  → *Explore: [Vertical Sectors](#06-vertical--industry-agents)*
-
-### 🔥 Trending Right Now (Live GitHub Stars & Velocity)
-*Ranked by live GitHub stars and recent commit velocity.*
-
-<!-- TRENDING_START -->
-| Rank | Project | Category | Stars | Last Active |
-| :---: | :--- | :--- | :---: | :---: |
-| **1** | **[ECC](https://github.com/affaan-m/ECC)** | 6.14. Cybersecurity & Threat Intelligence | `★ 322.8k` | `2026-12-14` |
-| **2** | **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** | 3.3. Micro-Agents & Lightweight SDKs | `★ 295.2k` | `2026-12-14` |
-| **3** | **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 3.3. Micro-Agents & Lightweight SDKs | `★ 272.5k` | `2026-12-15` |
-| **4** | **[OpenCode](https://github.com/sst/opencode)** | 6.1. Engineering & Systems | `★ 233k` | `2026-12-14` |
-| **5** | **[Firecrawl Extract Engine](https://github.com/firecrawl/firecrawl)** | 3.4. Agent Sandboxes & Execution Runtimes | `★ 220.3k` | `2026-12-14` |
-| **6** | **[ponytail](https://github.com/DietrichGebert/ponytail)** | 3.3. Micro-Agents & Lightweight SDKs | `★ 213.4k` | `2026-12-14` |
-| **7** | **[Ollama](https://github.com/ollama/ollama)** | 3.7. Local & Edge (On-Device Agents) | `★ 190.2k` | `2026-12-13` |
-| **8** | **[orca](https://github.com/stablyai/orca)** | 5.2. Voice & Presence | `★ 181.4k` | `2026-12-14` |
-| **9** | **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 10.1. Workflow & Low-Code | `★ 188.5k` | `2026-12-14` |
-| **10** | **[graphify](https://github.com/Graphify-Labs/graphify)** | 6.8. Data Analytics & Mathematics | `★ 161.1k` | `2026-12-13` |
-<!-- TRENDING_END -->
+</div>
 
 ---
 
@@ -191,7 +159,6 @@ graph TD
 
 | Section | Architecture Domain | Detailed Breakdown |
 | :--- | :--- | :--- |
-| **[01. What's New](#01-whats-new-right-now-q4-2026-digest)** | Digest | Q4 2026 breakthroughs across frontier reasoning, models, tools, and protocols |
 | **[02. Architecture](#02-the-nexum-architecture)** | Blueprint | 8-layer structural blueprint of the autonomous ecosystem |
 | **[03. The Agentic Stack](#03-the-agentic-stack)** | Core Infrastructure | [Frontier Models](#31-intelligence-frontier-models) • [Orchestration](#32-orchestration-frameworks) • [Micro-Agents](#33-micro-agents--lightweight-sdks) • [Sandboxes](#34-agent-sandboxes--execution-runtimes) • [Memory](#35-agent-memory--context-layer) • [Protocols](#36-connectivity-protocols--standards) • [Local & Edge](#37-local--edge-on-device-agents) • [MCP Servers](#38-production-mcp-servers--registry) • [Identity & Auth](#39-agent-identity-auth--discovery) |
 | **[04. Design Patterns](#04-agent-reasoning--design-patterns)** | Architecture | [ReAct](#41-react-reasoning--acting) • [Plan-and-Solve](#42-plan-and-solve--tree-of-thoughts-tot) • [Reflexion](#43-reflexion--verbal-reinforcement) • [Hierarchical Swarms](#44-hierarchical-supervisor-swarms) • [Dynamic Routing](#45-dynamic-intent-routing--self-assembly) • [HITL Gateways](#46-human-in-the-loop-hitl-gateways) |
