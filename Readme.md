@@ -1497,6 +1497,8 @@ graph TD
 - **[Coinbase Agent Wallet](https://coinbase.com)** `Infrastructure` — On-chain wallet infrastructure empowering agents to hold crypto, pay for compute, and settle smart contracts.
 - **[Crossmint](https://www.crossmint.com)** `Commercial` — Enterprise agent wallet platform unified across x402, AP2 mandates, and conversational checkout with programmable guardrails.
 - **[Skyfire](https://skyfire.xyz)** `Financial Infrastructure` — Banking and payment network enabling AI agents to hold balances and pay merchant endpoints.
+- **[AffixIO](https://www.npmjs.com/package/affixio)** `npm` `Agentic Pay` - Agentic Pay Kit. Install with `npm i affixio`. Host-side signed ACTION attestation before pay (x402BeforePay / Agentic Pay / KYA; not person KYC). ([GitHub](https://github.com/AffixIO/SDK)) ([docs](https://www.affix-io.com/agent-trust/))
+- **[CipherHouse x402 Payer Classifier](https://x402.ratingplay.cc/sellers/?utm_source=awesome-autonomus-ai-agents&utm_medium=directory&utm_campaign=x402-classifier)** `Open Source` `x402 Analytics` — Heuristic classifier for Base x402 USDC settlements that separates paying wallets into human-like, agent-like, script-like, and operator-test buckets across a rolling 30-day block sample ([source](https://github.com/cipherhouse-hq/x402-traffic-classifier)).
 - **[AffixIO](https://www.npmjs.com/package/affixio)** `npm` `Agentic Pay` — Agentic Pay Kit. Install with `npm i affixio`. Host-side signed ACTION attestation before pay (x402BeforePay / Agentic Pay / KYA; not person KYC). ([GitHub](https://github.com/AffixIO/SDK)) ([docs](https://www.affix-io.com/agent-trust/))
 
 
