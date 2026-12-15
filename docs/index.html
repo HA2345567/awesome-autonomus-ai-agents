@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NEXUM — The Agentic Universe (1,200+ Verified AI Agents & MCPs)</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --surface: #0f1624;
+      --surface-hover: #151f32;
+      --border: #243047;
+      --text: #f0f6fc;
+      --muted: #8b949e;
+      --accent: #58a6ff;
+      --accent-soft: rgba(88, 166, 255, 0.14);
+      --green: #3fb950;
+      --purple: #a371f7;
+    }
+    [data-theme="light"] {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --surface-hover: #f0f4f8;
+      --border: #d0d7de;
+      --text: #1f2328;
+      --muted: #57606a;
+      --accent: #0969da;
+      --accent-soft: rgba(9, 105, 218, 0.1);
+      --green: #1a7f37;
+      --purple: #8250df;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    .container { max-width: 1280px; margin: 0 auto; padding: 24px 20px 64px; }
+    header {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 16px; padding-bottom: 20px; border-bottom: 1px solid var(--border);
+    }
+    .brand h1 { margin: 0; font-size: 1.75rem; letter-spacing: 0.04em; }
+    .brand p { margin: 4px 0 0; color: var(--muted); font-size: 0.95rem; }
+    .header-actions { display: flex; gap: 10px; align-items: center; }
+    .btn {
+      background: var(--surface); color: var(--text); border: 1px solid var(--border);
+      padding: 8px 14px; border-radius: 8px; cursor: pointer; font-size: 0.875rem;
+      text-decoration: none; font-weight: 600; transition: 0.15s ease;
+    }
+    .btn:hover { background: var(--surface-hover); border-color: var(--accent); }
+    .controls {
+      margin-top: 20px; display: grid;
+      grid-template-columns: 1fr repeat(3, minmax(160px, auto)); gap: 12px;
+    }
+    @media (max-width: 860px) {
+      .controls { grid-template-columns: 1fr 1fr; }
+      .search-wrap { grid-column: 1 / -1; }
+    }
+    input, select {
+      width: 100%; background: var(--surface); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px; padding: 10px 14px;
+      font-size: 0.92rem; outline: none;
+    }
+    input:focus, select:focus { border-color: var(--accent); }
+    .pills {
+      display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 14px;
+    }
+    .pill {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      padding: 6px 12px; border-radius: 999px; font-size: 0.8rem; cursor: pointer;
+      font-weight: 600; transition: 0.15s ease;
+    }
+    .pill.active, .pill:hover {
+      background: var(--accent-soft); color: var(--accent); border-color: var(--accent);
+    }
+    .status-bar {
+      display: flex; justify-content: space-between; align-items: center;
+      color: var(--muted); font-size: 0.85rem; margin-bottom: 16px;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 14px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      padding: 16px; display: flex; flex-direction: column; gap: 10px;
+      transition: transform 0.12s ease, border-color 0.12s ease;
+    }
+    .card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .card-title {
+      font-weight: 700; font-size: 1.02rem; color: var(--accent);
+      text-decoration: none; word-break: break-word;
+    }
+    .card-title:hover { text-decoration: underline; }
+    .stars {
+      font-size: 0.78rem; font-weight: 700; color: var(--green);
+      background: rgba(63, 185, 80, 0.12); padding: 2px 8px; border-radius: 999px;
+      white-space: nowrap;
+    }
+    .card-desc { margin: 0; font-size: 0.88rem; color: var(--text); flex: 1; }
+    .card-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .tag {
+      font-size: 0.72rem; padding: 2px 8px; border-radius: 6px;
+      background: var(--bg); border: 1px solid var(--border); color: var(--muted);
+    }
+    .sub { font-size: 0.72rem; color: var(--purple); font-weight: 600; margin-left: auto; }
+    .load-more-wrap { text-align: center; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>NEXUM • The Agentic Universe</h1>
+        <p id="subtitle">Search 1,200+ verified autonomous AI agents, frameworks, protocols &amp; MCP servers</p>
+      </div>
+      <div class="header-actions">
+        <button id="themeBtn" class="btn" type="button">Toggle Theme</button>
+        <a class="btn" href="https://github.com/HA2345567/awesome-autonomus-ai-agents" target="_blank" rel="noopener">GitHub Repo ↗</a>
+      </div>
+    </header>
+
+    <div class="controls">
+      <div class="search-wrap">
+        <input id="searchInput" type="search" placeholder="Search agents, MCP servers, frameworks, protocols... (Press /)" />
+      </div>
+      <select id="subSelect"><option value="">All Sub-Categories</option></select>
+      <select id="licenseSelect">
+        <option value="">All Licenses / Tags</option>
+        <option value="MIT">MIT</option>
+        <option value="Apache">Apache 2.0</option>
+        <option value="Hosted MCP">Hosted MCP</option>
+        <option value="Commercial">Commercial</option>
+      </select>
+      <select id="sortSelect">
+        <option value="default">Sort: Curated Order</option>
+        <option value="stars">Sort: Most Stars</option>
+        <option value="name">Sort: Name (A–Z)</option>
+      </select>
+    </div>
+
+    <div id="sectionPills" class="pills"></div>
+
+    <div class="status-bar">
+      <span id="countText">Loading catalog...</span>
+      <span>Built automatically from <code>Readme.md</code></span>
+    </div>
+
+    <div id="grid" class="grid"></div>
+    <div class="load-more-wrap">
+      <button id="loadMoreBtn" class="btn" type="button" style="display:none;">Load More</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    const data = window.NEXUM_DATA || { total: 0, sections: [], items: [] };
+    const PAGE_SIZE = 60;
+    let activeSection = "";
+    let visibleCount = PAGE_SIZE;
+    let filtered = [];
+
+    const $ = (id) => document.getElementById(id);
+    const searchInput = $("searchInput");
+    const subSelect = $("subSelect");
+    const licenseSelect = $("licenseSelect");
+    const sortSelect = $("sortSelect");
+    const sectionPills = $("sectionPills");
+    const grid = $("grid");
+    const countText = $("countText");
+    const loadMoreBtn = $("loadMoreBtn");
+    const themeBtn = $("themeBtn");
+
+    // Theme
+    const savedTheme = localStorage.getItem("nexum-theme") || "dark";
+    document.documentElement.setAttribute("data-theme", savedTheme);
+    themeBtn.addEventListener("click", () => {
+      const next = document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark";
+      document.documentElement.setAttribute("data-theme", next);
+      localStorage.setItem("nexum-theme", next);
+    });
+
+    // Keyboard shortcut `/`
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "/" && document.activeElement !== searchInput) {
+        e.preventDefault();
+        searchInput.focus();
+      }
+    });
+
+    // Section pills
+    const allPill = document.createElement("button");
+    allPill.className = "pill active";
+    allPill.textContent = `All (${data.items.length})`;
+    allPill.onclick = () => selectSection("", allPill);
+    sectionPills.appendChild(allPill);
+
+    data.sections.forEach((sec) => {
+      const btn = document.createElement("button");
+      btn.className = "pill";
+      btn.textContent = sec;
+      btn.onclick = () => selectSection(sec, btn);
+      sectionPills.appendChild(btn);
+    });
+
+    function populateSubcategories() {
+      const subs = new Set();
+      data.items.forEach((it) => {
+        if (!activeSection || it.section === activeSection) subs.add(it.subsection);
+      });
+      subSelect.innerHTML = '<option value="">All Sub-Categories</option>';
+      Array.from(subs).sort().forEach((s) => {
+        const opt = document.createElement("option");
+        opt.value = s;
+        opt.textContent = s;
+        subSelect.appendChild(opt);
+      });
+    }
+
+    function selectSection(sec, btn) {
+      activeSection = sec;
+      document.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
+      btn.classList.add("active");
+      populateSubcategories();
+      visibleCount = PAGE_SIZE;
+      applyFilters();
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+    }
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      const sub = subSelect.value;
+      const lic = licenseSelect.value.toLowerCase();
+      const sort = sortSelect.value;
+
+      filtered = data.items.filter((it) => {
+        if (activeSection && it.section !== activeSection) return false;
+        if (sub && it.subsection !== sub) return false;
+        if (lic && !it.tags.some((t) => t.toLowerCase().includes(lic))) return false;
+        if (q) {
+          const hay = `${it.name} ${it.desc} ${it.subsection} ${it.tags.join(" ")}`.toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      if (sort === "stars") filtered.sort((a, b) => b.stars - a.stars);
+      else if (sort === "name") filtered.sort((a, b) => a.name.localeCompare(b.name));
+
+      render();
+    }
+
+    function render() {
+      const slice = filtered.slice(0, visibleCount);
+      countText.textContent = `Showing ${slice.length} of ${filtered.length} matching entries (${data.total} total)`;
+      grid.innerHTML = slice.map((it) => `
+        <article class="card">
+          <div class="card-top">
+            <a class="card-title" href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.name)} ↗</a>
+            ${it.stars > 0 ? `<span class="stars">★ ${it.stars >= 1000 ? (it.stars/1000).toFixed(1).replace(/\.0$/, "") + "k" : it.stars}</span>` : ""}
+          </div>
+          <p class="card-desc">${escapeHtml(it.desc)}</p>
+          <div class="card-meta">
+            ${it.tags.slice(0, 3).map((t) => `<span class="tag">${escapeHtml(t)}</span>`).join("")}
+            <span class="sub">${escapeHtml(it.subsection)}</span>
+          </div>
+        </article>
+      `).join("");
+
+      loadMoreBtn.style.display = filtered.length > visibleCount ? "inline-block" : "none";
+    }
+
+    [searchInput, subSelect, licenseSelect, sortSelect].forEach((el) => {
+      el.addEventListener("input", () => { visibleCount = PAGE_SIZE; applyFilters(); });
+    });
+    loadMoreBtn.addEventListener("click", () => { visibleCount += PAGE_SIZE; render(); });
+
+    populateSubcategories();
+    applyFilters();
+  </script>
+</body>
+</html>
