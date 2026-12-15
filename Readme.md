@@ -37,12 +37,12 @@
 
 <div align="center">
 
-<a href="https://star-history.com/#affaan-m/ECC&NousResearch/hermes-agent&sst/opencode&firecrawl/firecrawl&ollama/ollama&Significant-Gravitas/AutoGPT&n8n-io/n8n&open-webui/open-webui&langchain-ai/langchain&langgenius/dify&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=affaan-m/ECC,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,ollama/ollama,Significant-Gravitas/AutoGPT,n8n-io/n8n,open-webui/open-webui,langchain-ai/langchain,langgenius/dify&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=affaan-m/ECC,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,ollama/ollama,Significant-Gravitas/AutoGPT,n8n-io/n8n,open-webui/open-webui,langchain-ai/langchain,langgenius/dify&type=Date" />
-    <img alt="Trending AI Agents Star History Chart" src="https://api.star-history.com/svg?repos=affaan-m/ECC,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,ollama/ollama,Significant-Gravitas/AutoGPT,n8n-io/n8n,open-webui/open-webui,langchain-ai/langchain,langgenius/dify&type=Date" />
-  </picture>
+<a href="https://www.star-history.com/?repos=affaan-m%2FECC%2Cdeepseek-ai%2Fdeepseek-harness%2CNousResearch%2Fhermes-agent%2Csst%2Fopencode%2Cfirecrawl%2Ffirecrawl%2CDietrichGebert%2Fponytail%2Collama%2Follama%2Cstablyai%2Forca%2CSignificant-Gravitas%2FAutoGPT%2CGraphify-Labs%2Fgraphify&type=date&legend=top-left">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=affaan-m/ECC%2Cdeepseek-ai/deepseek-harness%2CNousResearch/hermes-agent%2Csst/opencode%2Cfirecrawl/firecrawl%2CDietrichGebert/ponytail%2Collama/ollama%2Cstablyai/orca%2CSignificant-Gravitas/AutoGPT%2CGraphify-Labs/graphify&type=date&theme=dark&legend=top-left" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=affaan-m/ECC%2Cdeepseek-ai/deepseek-harness%2CNousResearch/hermes-agent%2Csst/opencode%2Cfirecrawl/firecrawl%2CDietrichGebert/ponytail%2Collama/ollama%2Cstablyai/orca%2CSignificant-Gravitas/AutoGPT%2CGraphify-Labs/graphify&type=date&legend=top-left" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=affaan-m/ECC%2Cdeepseek-ai/deepseek-harness%2CNousResearch/hermes-agent%2Csst/opencode%2Cfirecrawl/firecrawl%2CDietrichGebert/ponytail%2Collama/ollama%2Cstablyai/orca%2CSignificant-Gravitas/AutoGPT%2CGraphify-Labs/graphify&type=date&legend=top-left" />
+ </picture>
 </a>
 
 </div>
