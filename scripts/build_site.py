@@ -10,6 +10,7 @@ import re
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 README = ROOT / "Readme.md"
 DOCS_DIR = ROOT / "docs"
+STARS_JSON = DOCS_DIR / "stars.json"
 
 BULLET_RE = re.compile(
     r"^\s*-\s+\*\*\[([^\]]+)\]\((https?://[^\)]+)\)\*\*(.*?)\s+—\s+(.+)$"
@@ -90,8 +91,30 @@ def build() -> int:
                 }
             )
 
+    stars_cache: dict[str, dict] = {}
+    stars_updated = ""
+    if STARS_JSON.exists():
+        raw_stars = json.loads(STARS_JSON.read_text(encoding="utf-8"))
+        stars_cache = raw_stars.get("repos", {})
+        stars_updated = raw_stars.get("updatedAt", "")
+
+    gh_re = re.compile(r"^https?://github\.com/([^/]+)/([^/#?]+)")
+    for it in items:
+        m = gh_re.match(it["url"])
+        if m:
+            slug = f"{m.group(1)}/{m.group(2).removesuffix('.git')}"
+            st = stars_cache.get(slug)
+            if st:
+                it["stars"] = st.get("stars", it["stars"])
+                it["forks"] = st.get("forks", 0)
+                it["pushedAt"] = st.get("pushedAt", "")
+                it["trendScore"] = st.get("trendScore", 0)
+                it["trendRank"] = st.get("trendRank", 9999)
+                it["trending"] = bool(st.get("trending", False))
+
     payload = {
         "total": len(items),
+        "starsUpdatedAt": stars_updated,
         "sections": sorted({i["section"] for i in items}),
         "items": items,
     }

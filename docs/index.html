@@ -100,6 +100,11 @@
       background: rgba(63, 185, 80, 0.12); padding: 2px 8px; border-radius: 999px;
       white-space: nowrap;
     }
+    .trend-badge {
+      font-size: 0.72rem; font-weight: 700; color: #ff7b72;
+      background: rgba(255, 123, 114, 0.14); padding: 2px 8px; border-radius: 999px;
+      white-space: nowrap;
+    }
     .card-desc { margin: 0; font-size: 0.88rem; color: var(--text); flex: 1; }
     .card-meta { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
     .tag {
@@ -136,8 +141,10 @@
         <option value="Commercial">Commercial</option>
       </select>
       <select id="sortSelect">
+        <option value="trending">Sort: 🔥 Trending Right Now</option>
+        <option value="stars">Sort: ★ Most GitHub Stars</option>
+        <option value="recent">Sort: ⏱ Recently Pushed</option>
         <option value="default">Sort: Curated Order</option>
-        <option value="stars">Sort: Most Stars</option>
         <option value="name">Sort: Name (A–Z)</option>
       </select>
     </div>
@@ -195,14 +202,22 @@
     const allPill = document.createElement("button");
     allPill.className = "pill active";
     allPill.textContent = `All (${data.items.length})`;
-    allPill.onclick = () => selectSection("", allPill);
+    allPill.onclick = () => selectSection("", allPill, false);
     sectionPills.appendChild(allPill);
+
+    const trendPill = document.createElement("button");
+    trendPill.className = "pill";
+    trendPill.textContent = "🔥 Trending Right Now (Top 50)";
+    trendPill.onclick = () => selectSection("", trendPill, true);
+    sectionPills.appendChild(trendPill);
+
+    let onlyTrending = false;
 
     data.sections.forEach((sec) => {
       const btn = document.createElement("button");
       btn.className = "pill";
       btn.textContent = sec;
-      btn.onclick = () => selectSection(sec, btn);
+      btn.onclick = () => selectSection(sec, btn, false);
       sectionPills.appendChild(btn);
     });
 
@@ -220,8 +235,9 @@
       });
     }
 
-    function selectSection(sec, btn) {
+    function selectSection(sec, btn, trendingOnly = false) {
       activeSection = sec;
+      onlyTrending = trendingOnly;
       document.querySelectorAll(".pill").forEach((p) => p.classList.remove("active"));
       btn.classList.add("active");
       populateSubcategories();
@@ -240,6 +256,7 @@
       const sort = sortSelect.value;
 
       filtered = data.items.filter((it) => {
+        if (onlyTrending && !it.trending) return false;
         if (activeSection && it.section !== activeSection) return false;
         if (sub && it.subsection !== sub) return false;
         if (lic && !it.tags.some((t) => t.toLowerCase().includes(lic))) return false;
@@ -250,7 +267,9 @@
         return true;
       });
 
-      if (sort === "stars") filtered.sort((a, b) => b.stars - a.stars);
+      if (sort === "trending") filtered.sort((a, b) => (b.trendScore || 0) - (a.trendScore || 0) || b.stars - a.stars);
+      else if (sort === "stars") filtered.sort((a, b) => b.stars - a.stars);
+      else if (sort === "recent") filtered.sort((a, b) => (b.pushedAt || "").localeCompare(a.pushedAt || ""));
       else if (sort === "name") filtered.sort((a, b) => a.name.localeCompare(b.name));
 
       render();
@@ -258,12 +277,16 @@
 
     function render() {
       const slice = filtered.slice(0, visibleCount);
-      countText.textContent = `Showing ${slice.length} of ${filtered.length} matching entries (${data.total} total)`;
+      const synced = data.starsUpdatedAt ? ` • Stars synced ${data.starsUpdatedAt.slice(0, 10)}` : "";
+      countText.textContent = `Showing ${slice.length} of ${filtered.length} matching entries (${data.total} total${synced})`;
       grid.innerHTML = slice.map((it) => `
         <article class="card">
           <div class="card-top">
             <a class="card-title" href="${escapeHtml(it.url)}" target="_blank" rel="noopener">${escapeHtml(it.name)} ↗</a>
-            ${it.stars > 0 ? `<span class="stars">★ ${it.stars >= 1000 ? (it.stars/1000).toFixed(1).replace(/\.0$/, "") + "k" : it.stars}</span>` : ""}
+            <div style="display:flex;gap:6px;align-items:center;">
+              ${it.trending ? `<span class="trend-badge">🔥 #${it.trendRank}</span>` : ""}
+              ${it.stars > 0 ? `<span class="stars">★ ${it.stars >= 1000 ? (it.stars/1000).toFixed(1).replace(/\.0$/, "") + "k" : it.stars}</span>` : ""}
+            </div>
           </div>
           <p class="card-desc">${escapeHtml(it.desc)}</p>
           <div class="card-meta">

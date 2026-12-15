@@ -69,6 +69,24 @@
   Vertical agent adoption accelerates beyond software and GTM into physical-world workflows—autonomous BIM/CAD permitting, smart-grid energy forecasting, UAV/geospatial intelligence, and automated insurance claims adjudication.  
   → *Explore: [Vertical Sectors](#06-vertical--industry-agents)*
 
+### 🔥 Trending Right Now (Live GitHub Stars & Velocity)
+*Auto-synced from live GitHub stars and recent commit velocity via `python scripts/update_stars.py --update-readme`. View the full Top 50 in the [Interactive Web UI](docs/index.html).*
+
+<!-- TRENDING_START -->
+| Rank | Project | Category | Stars | Last Active |
+| :---: | :--- | :--- | :---: | :---: |
+| **1** | **[ECC](https://github.com/affaan-m/ECC)** | 6.14. Cybersecurity & Threat Intelligence | `★ 322.8k` | `2026-12-14` |
+| **2** | **[deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)** | 3.3. Micro-Agents & Lightweight SDKs | `★ 295.2k` | `2026-12-14` |
+| **3** | **[hermes-agent](https://github.com/NousResearch/hermes-agent)** | 3.3. Micro-Agents & Lightweight SDKs | `★ 272.5k` | `2026-12-15` |
+| **4** | **[OpenCode](https://github.com/sst/opencode)** | 6.1. Engineering & Systems | `★ 233k` | `2026-12-14` |
+| **5** | **[Firecrawl Extract Engine](https://github.com/firecrawl/firecrawl)** | 3.4. Agent Sandboxes & Execution Runtimes | `★ 220.3k` | `2026-12-14` |
+| **6** | **[ponytail](https://github.com/DietrichGebert/ponytail)** | 3.3. Micro-Agents & Lightweight SDKs | `★ 213.4k` | `2026-12-14` |
+| **7** | **[Ollama](https://github.com/ollama/ollama)** | 3.7. Local & Edge (On-Device Agents) | `★ 190.2k` | `2026-12-13` |
+| **8** | **[orca](https://github.com/stablyai/orca)** | 5.2. Voice & Presence | `★ 181.4k` | `2026-12-14` |
+| **9** | **[AutoGPT](https://github.com/Significant-Gravitas/AutoGPT)** | 10.1. Workflow & Low-Code | `★ 188.5k` | `2026-12-14` |
+| **10** | **[graphify](https://github.com/Graphify-Labs/graphify)** | 6.8. Data Analytics & Mathematics | `★ 161.1k` | `2026-12-13` |
+<!-- TRENDING_END -->
+
 ---
 
 ## 02. The NEXUM Architecture
