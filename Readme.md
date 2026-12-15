@@ -64,6 +64,12 @@
 ### 🔥 Trending Right Now (Live GitHub Stars & Velocity)
 *Ranked by live GitHub stars and recent commit velocity.*
 
+<div align="center">
+
+![Top 10 Trending AI Agents by GitHub Stars](charts/trending-stars.svg)
+
+</div>
+
 <!-- TRENDING_START -->
 | Rank | Project | Category | Stars | Last Active |
 | :---: | :--- | :--- | :---: | :---: |
