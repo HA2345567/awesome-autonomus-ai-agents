@@ -37,11 +37,11 @@
 
 <div align="center">
 
-<a href="https://star-history.com/#affaan-m/ECC&deepseek-ai/deepseek-harness&NousResearch/hermes-agent&sst/opencode&firecrawl/firecrawl&DietrichGebert/ponytail&ollama/ollama&stablyai/orca&Significant-Gravitas/AutoGPT&Graphify-Labs/graphify&Date">
+<a href="https://star-history.com/#affaan-m/ECC&NousResearch/hermes-agent&sst/opencode&firecrawl/firecrawl&ollama/ollama&Significant-Gravitas/AutoGPT&n8n-io/n8n&open-webui/open-webui&langchain-ai/langchain&langgenius/dify&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=affaan-m/ECC,deepseek-ai/deepseek-harness,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,DietrichGebert/ponytail,ollama/ollama,stablyai/orca,Significant-Gravitas/AutoGPT,Graphify-Labs/graphify&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=affaan-m/ECC,deepseek-ai/deepseek-harness,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,DietrichGebert/ponytail,ollama/ollama,stablyai/orca,Significant-Gravitas/AutoGPT,Graphify-Labs/graphify&type=Date" />
-    <img alt="Trending AI Agents Star History Chart" src="https://api.star-history.com/svg?repos=affaan-m/ECC,deepseek-ai/deepseek-harness,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,DietrichGebert/ponytail,ollama/ollama,stablyai/orca,Significant-Gravitas/AutoGPT,Graphify-Labs/graphify&type=Date" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=affaan-m/ECC,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,ollama/ollama,Significant-Gravitas/AutoGPT,n8n-io/n8n,open-webui/open-webui,langchain-ai/langchain,langgenius/dify&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=affaan-m/ECC,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,ollama/ollama,Significant-Gravitas/AutoGPT,n8n-io/n8n,open-webui/open-webui,langchain-ai/langchain,langgenius/dify&type=Date" />
+    <img alt="Trending AI Agents Star History Chart" src="https://api.star-history.com/svg?repos=affaan-m/ECC,NousResearch/hermes-agent,sst/opencode,firecrawl/firecrawl,ollama/ollama,Significant-Gravitas/AutoGPT,n8n-io/n8n,open-webui/open-webui,langchain-ai/langchain,langgenius/dify&type=Date" />
   </picture>
 </a>
 
