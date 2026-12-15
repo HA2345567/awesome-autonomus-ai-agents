@@ -1,13 +1,5 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/nexum-banner-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/nexum-banner-light.svg" />
-  <img alt="NEXUM: The Agentic Universe" src="assets/nexum-banner-dark.svg" width="100%" />
-</picture>
-
-<br/><br/>
-
 # NEXUM : The Agentic Universe
 ### *The Definitive Open-Source Directory & Architectural Standard for Autonomous AI Systems (2026 Edition)*
 
@@ -29,14 +21,14 @@
 
 <br/>
 
-[**Interactive Web UI**](docs/index.html) &nbsp;•&nbsp; [**What's New**](#01-whats-new-right-now-q4-2026-digest) &nbsp;•&nbsp; [**Architecture**](#02-the-nexum-architecture) &nbsp;•&nbsp; [**The Stack**](#03-the-agentic-stack) &nbsp;•&nbsp; [**Design Patterns**](#04-agent-reasoning--design-patterns) &nbsp;•&nbsp; [**MCP Registry**](#38-production-mcp-servers--registry) &nbsp;•&nbsp; [**Vertical Agents**](#06-vertical--industry-agents) &nbsp;•&nbsp; [**Guardians & Safety**](#08-guardians-security--governance) &nbsp;•&nbsp; [**Commerce Rails**](#09-agentic-commerce--payments-protocols) &nbsp;•&nbsp; [**Contribute**](#14-join-the-vanguard)
+[**What's New**](#01-whats-new-right-now-q4-2026-digest) &nbsp;•&nbsp; [**Architecture**](#02-the-nexum-architecture) &nbsp;•&nbsp; [**The Stack**](#03-the-agentic-stack) &nbsp;•&nbsp; [**Design Patterns**](#04-agent-reasoning--design-patterns) &nbsp;•&nbsp; [**MCP Registry**](#38-production-mcp-servers--registry) &nbsp;•&nbsp; [**Vertical Agents**](#06-vertical--industry-agents) &nbsp;•&nbsp; [**Guardians & Safety**](#08-guardians-security--governance) &nbsp;•&nbsp; [**Commerce Rails**](#09-agentic-commerce--payments-protocols) &nbsp;•&nbsp; [**Contribute**](#14-join-the-vanguard)
 
 </div>
 
 > [!NOTE]
-> **Why NEXUM Exists:** The autonomous AI ecosystem moves faster than static lists can track—links rot, duplicates pile up, and categories blur. NEXUM is a **CI-validated, zero-drift architectural directory** of **1,200+** live-checked agents, frameworks, sandboxes, protocols, and production MCP servers, organized by system layer for engineers and architects.
+> **Why NEXUM Exists:** The autonomous AI ecosystem moves faster than static lists can track—links rot, duplicates pile up, and categories blur. NEXUM is a **curated, zero-drift architectural directory** of **1,200+** live-checked agents, frameworks, sandboxes, protocols, and production MCP servers, organized by system layer for engineers and architects.
 >
-> **Quick Start for Contributors:** Fork the repo, add your entry in the `- **[Name](URL)** \`License\` — Description.` format, and run `python scripts/validate_registry.py` + `python scripts/verify_links.py --only-new` before opening a PR (see [CONTRIBUTING.md](CONTRIBUTING.md)).
+> **Quick Start for Contributors:** Fork the repo, add your entry in the `- **[Name](URL)** \`License\` — Description.` format, and open a PR (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
 ---
 
@@ -70,7 +62,7 @@
   → *Explore: [Vertical Sectors](#06-vertical--industry-agents)*
 
 ### 🔥 Trending Right Now (Live GitHub Stars & Velocity)
-*Auto-synced from live GitHub stars and recent commit velocity via `python scripts/update_stars.py --update-readme`. View the full Top 50 in the [Interactive Web UI](docs/index.html).*
+*Ranked by live GitHub stars and recent commit velocity.*
 
 <!-- TRENDING_START -->
 | Rank | Project | Category | Stars | Last Active |

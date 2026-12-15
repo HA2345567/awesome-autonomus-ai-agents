@@ -10,4 +10,3 @@
 - [ ] URL contains no `?ref=` or `?utm_*` tracking parameters.
 - [ ] All Markdown links `[text](url)` are properly closed.
 - [ ] Entry is placed inside the appropriate section (not after the closing `</div>` footer).
-- [ ] Ran `python scripts/validate_registry.py` locally with exit code `0`.
