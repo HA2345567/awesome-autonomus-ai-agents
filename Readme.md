@@ -637,6 +637,10 @@ graph TD
 - **[remocn](https://github.com/Remocn/remocn)** `MIT` `★2.2k` — Production-ready animations, transitions, backgrounds, and scenes for Remotion.
 - **[mcp-unity](https://github.com/CoderGamester/mcp-unity)** `MIT` `★2k` — Model Context Protocol MCP plugin to connect with Unity Editor — designed for Cursor, Claude Code, Codex, Windsurf and other IDEs.
 - **[figwright](https://github.com/awdr74100/figwright)** `MIT` `★1.7k` — Free, two-way Figma MCP server. Turn designs into framework-aware code, and push code back to the canvas. Works with Claude Code, Cursor, Codex, and any MCP client.
+- **[Hookcut](https://github.com/CancelYourSaas/hookcut-mcp)** `MIT` `Local stdio` `Free` — Local MCP server that turns long videos into branded, captioned vertical shorts; the model picks the moments and Hookcut renders them.
+- **[Slidecut](https://github.com/CancelYourSaas/slidecut-mcp)** `MIT` `Local stdio` `Free` — Local MCP server that makes TikTok and Instagram photo slideshows; the model writes the slides and Slidecut renders them.
+- **[Publishr](https://github.com/CancelYourSaas/publishr-mcp)** `MIT` `Local stdio` `Free` — Local MCP server that writes, scores and publishes SEO articles to WordPress, Ghost, Notion, Shopify, HubSpot or a webhook from Claude.
+- **[AI Detector](https://github.com/CancelYourSaas/ai-detector)** `MIT` `Local stdio` `Free` — Local MCP server, CLI and git-push gate that flags AI-sounding copy in sites and repos with explainable tell rules plus a local open-weights classifier.
 
 #### Finance, Crypto, Wallets & Equity Research
 - **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** `MIT` `Hosted MCP` — Official Ed25519 spend MCP enabling AI agents to issue USDT-funded virtual Visa/Mastercard cards, travel eSIMs, and digital gift cards.
@@ -666,6 +670,8 @@ graph TD
 - **[whodb](https://github.com/clidey/whodb)** `Apache-2.0` `★5.1k` — Where data access meets operational intelligence.
 - **[prest](https://github.com/prest/prest)** `MIT` `★4.6k` — Instant REST and MCP APIs for PostgreSQL and MySQL, on existing or new databases. CRUD, custom SQL routes, auth and ACL without writing a backend. Low-code, ⚡ realtime, high-performance. Native MySQL...
 - **[google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp)** `Apache-2.0` `★4k` — MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally stdio or as a...
+- **[SEO MCP](https://github.com/CancelYourSaas/seo-mcp)** `MIT` `Local stdio` `Free` — Local MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.
+- **[X MCP](https://github.com/CancelYourSaas/x-mcp)** `MIT` `Local stdio` `Free` — Local MCP server that finds top posts and reply opportunities on X, drafts, schedules and posts through a Chrome extension in the user's own logged-in browser.
 
 #### Jobs, Travel, Healthcare & Public Data
 - **[CareJobs.Now MCP](https://github.com/yumaheymans/carejobs-mcp)** `MIT` `Hosted MCP` — Keyless, read-only remote MCP server with 6 tools to search 170,000+ open US healthcare jobs, employers, and posted pay ranges.
