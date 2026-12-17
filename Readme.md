@@ -405,7 +405,7 @@ graph TD
 - **[helix](https://github.com/helixml/helix)** `Open Source` `★833` — ♾️ Private Agent Fleet with Spec Coding. Each agent gets their own GPU-accelerated desktop. Run Claude, Codex, Gemini and open models on a full private AI Stack ♾️.
 - **[mnemon](https://github.com/mnemon-dev/mnemon)** `Apache-2.0` `★779` — LLM-supervised persistent memory for AI agents — graph-based recall, cross-session knowledge, single binary. Works with DeepSeek Harness, Claude Code, OpenClaw, and any agent runtime.
 - **[syftr](https://github.com/datarobot/syftr)** `MIT` `★348` — syftr is an agent optimizer that helps you find the best agentic workflows for your budget.
-- **[ClickHouse Loom](https://github.com/ClickHouse/loom)** `Apache-2.0` `★334` — Self-hosted MCP server that a team's coding agents share: memory linked to code, a code index, document search, decision records and run history. A lesson that names a function or file is flagged when that code changes in a later indexed commit.
+- **[ClickHouse Loom](https://github.com/ClickHouse/loom)** `Apache-2.0` `★334` — Self-hosted MCP server that a team's coding agents share: memory linked to code, a code index, document search, decision records and run history. A lesson that names a function or class is flagged when that definition changes in a later indexed commit; a rule about a whole file is flagged only when the file moves or is removed.
 - **[llm-reader](https://github.com/m92vyas/llm-reader)** `MIT` `★320` — Turn Webpage to LLM friendly input text. Similar to Firecrawl and Jina Reader API. Makes RAG, AI web scraping, image & webpage links extraction easy.
 
 ### 3.6. Connectivity (Protocols & Standards)
