@@ -744,6 +744,7 @@ graph TD
 - **[OpenAI Operator](https://openai.com)** `Proprietary` — Autonomous browser agent capable of executing complex web tasks like travel booking, shopping, and research.
 - **[Cline / Roo Code](https://github.com/cline/cline)** `MIT` `67k Stars` — VS Code extension agent featuring full autonomous terminal, file edit, and browser preview loops.
 - **[Open Interpreter](https://github.com/KillianLucas/open-interpreter)** `MIT` `68k Stars` — Natural language command-line agent executing code locally across Python, JS, Shell, and native OS apps.
+- **[computer-use-mini](https://github.com/joenayer/computer-use-mini)** `MIT` — Rust MCP server (`~8 MB` RAM) + MV3 Chrome extension for signed-in background tab automation, OS accessibility, PTYs, and filesystem control across Linux, macOS, and Windows.
 - **[Midscene.js](https://github.com/web-infra-dev/midscene)** `MIT` — Multimodal AI-powered UI automation and visual testing tool for web apps that executes natural language steps via visual grounding.
 - **[LaVague](https://github.com/lavague-ai/LaVague)** `Apache 2.0` — Large Action Model (LAM) framework generating executable browser automation code directly from visual web pages and natural language goals.
 - **[Playwright AI Agent](https://github.com/microsoft/playwright)** `Apache 2.0` — Microsoft's autonomous end-to-end web testing and browser automation harness powered by vision-language agents.
