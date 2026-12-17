@@ -676,6 +676,7 @@ graph TD
 - **[google-analytics-mcp](https://github.com/googleanalytics/google-analytics-mcp)** `Apache-2.0` `★4k` — MCP server for Google Analytics. Lets AI assistants like Gemini and Claude query Google Analytics reports, realtime data, and account/property info via the Admin and Data APIs. Runs locally stdio or as a...
 - **[SEO MCP](https://github.com/CancelYourSaas/seo-mcp)** `MIT` `Local stdio` `Free` — Local MCP server for Google Search Console, GA4, Bing Webmaster, IndexNow, site crawling, and AI-readiness and AI-visibility checks.
 - **[X MCP](https://github.com/CancelYourSaas/x-mcp)** `MIT` `Local stdio` `Free` — Local MCP server that finds top posts and reply opportunities on X, drafts, schedules and posts through a Chrome extension in the user's own logged-in browser.
+- **[SeedTopic MCP](https://github.com/Pocketaigc/seedtopic-mcp)** `MIT` `Local stdio` `Freemium` — Zero-dependency Python 3.10+ stdio MCP server exposing 7 tools for Reddit subreddit rule pre-checks, 0-credit deletion-risk order previews, and post/comment order tracking via /api/client/v1 (includes offline zero-key `--demo` mode).
 
 #### Jobs, Travel, Healthcare & Public Data
 - **[CareJobs.Now MCP](https://github.com/yumaheymans/carejobs-mcp)** `MIT` `Hosted MCP` — Keyless, read-only remote MCP server with 6 tools to search 170,000+ open US healthcare jobs, employers, and posted pay ranges.
