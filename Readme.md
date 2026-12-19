@@ -460,6 +460,7 @@ graph TD
 - **[My-Brain-Is-Full-Crew](https://github.com/gnekt/My-Brain-Is-Full-Crew)** `Open Source` `★4k` — Built by a PhD who couldn't make any other second brain stick. You dump thoughts in chat and 8 AI agents + 14 skills organize your vault, links, meetings, email and deadlines on Claude Code, Codex CLI...
 - **[MiroFish-Offline](https://github.com/nikmcfly/MiroFish-Offline)** `AGPL-3.0` `★2.8k` — Offline multi-agent simulation & prediction engine. English fork of MiroFish with Neo4j + Ollama local stack.
 - **[LLM-VM](https://github.com/anarchy-ai/LLM-VM)** `MIT` `★495` — irresponsible innovation. Try now at https://chat.dev/.
+- **[Praxi-Bot](https://github.com/emreocell/Praxi-Bot)** `Apache-2.0` `★32` — Local-first desktop AI agent platform built with Rust and Tauri that connects to MCP servers and asks for approval before actions that change something.
 
 ### 3.8. Production MCP Servers & Registry
 *Production-ready Model Context Protocol (MCP) servers enabling seamless tool augmentation.*
