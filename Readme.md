@@ -695,6 +695,7 @@ graph TD
 - **[Trail-Code](https://github.com/trailhq/Trail-Code)** `MIT` `★11.8k` — One shared memory for every coding agent on your team. Claude Code, Cursor and Codex get a map of your code and your team's past decisions, so they pick up where you left off.
 - **[Jantt](https://github.com/AhmadHassan-BTed/Jantt)** `MIT` `★6.2k` — Free, open-source Gantt charts and roadmaps with built-in AI. No code, no paywalls: plan timelines, Kanban, dependencies, and budgets offline or in free cloud rooms, import/export MS Project and P6, or...
 - **[aoci-code](https://github.com/aoci-spec/aoci-code)** `Open Source` `★3.3k` — A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code...
+- **[traxy](https://github.com/traxy-ai/traxy-plugin)** - AI GTM engine MCP server (`https://api.traxy.ai/api/v1/mcp`) and agent skills for B2B lead discovery and LinkedIn and email outbound with user approval.
 
 ### 3.9. Agent Identity, Auth & Discovery
 *Cryptographic identity, OAuth 2.1 delegation, Know-Your-Agent (KYA) attestation, and A2A/MCP discovery registries.*
