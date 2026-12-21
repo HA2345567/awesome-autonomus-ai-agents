@@ -364,6 +364,7 @@ graph TD
 - **[Zep / Graphiti](https://github.com/getzep/graphiti)** `Apache 2.0` `Temporal Graph` — Temporal knowledge graph engine that dynamically extracts and updates episodic memory for autonomous agents.
 - **[HippoRAG](https://github.com/OSU-NLP-Group/HippoRAG)** `Apache 2.0` `Hippocampal Memory` — Neurobiologically inspired long-term memory indexing framework enabling continuous knowledge integration and multi-hop reasoning.
 - **[Khoj](https://github.com/khoj-ai/khoj)** `AGPL-3.0` `20k Stars` — Open-source personal AI second brain with offline episodic memory, search indexation across documents, and custom agent creation.
+- **[ReMynd](https://remyndai.com)** `Freemium` `macOS` — Local photographic memory for AI agents that captures focused windows and transcribes audio locally, with MCP support for Claude Code and Codex.
 - **[Supermemory](https://github.com/supermemoryai/supermemory)** `MIT` — Open-source build-your-own memory engine for AI agents with document vectorization and temporal search.
 - **[Cognee](https://github.com/topobyte/cognee)** `Apache 2.0` — Memory management and graph-RAG pipeline for LLMs and agents, organizing unstructured context into searchable knowledge graphs.
 - **[VectorShift Memory Engine](https://www.vectorshift.ai/)** `Commercial` — Enterprise memory and knowledge retrieval infrastructure for autonomous multi-step pipelines.
