@@ -664,6 +664,7 @@ graph TD
 
 #### Sales, GTM, Analytics & Directories
 - **[Datacircle](https://datacircle.dev/docs/mcp)** `Hosted MCP` `Free` — Keyless remote Streamable HTTP MCP server for discovering GTM APIs and comparing provider pricing plans.
+- **[Leadsets](https://github.com/leadsets/leadsets-mcp)** `Hosted MCP` `Freemium` — Remote MCP server and REST API that give AI agents B2B people and company data: search people and companies, enrich records, verify work emails, and scrape public company and careers pages (`https://mcp.leadsets.ai`).
 - **[Revenue Scout](https://revenuescout.ai/product/agents)** `Hosted MCP` `Freemium` — Remote Streamable HTTP MCP for reviewing saved leads, inspecting source conversations, and preparing scoped reply drafts.
 - **[Transformer.gg](https://transformer.gg/)** `MIT` `Hosted MCP` `Freemium` — Remote MCP server for sourcing X creators, pricing sponsorships, funding offers, and tracking conversions and payouts.
 - **[Improvado MCP](https://github.com/tekliner/improvado-mcp)** `Hosted MCP` `Official` — Official remote OAuth MCP server for querying advertising and marketing analytics data connected to an Improvado workspace.
