@@ -499,7 +499,7 @@ graph TD
 - **[nginx-ui](https://github.com/0xJacky/nginx-ui)** `AGPL-3.0` `★12k` — Yet another WebUI for Nginx.
 - **[mobile-mcp](https://github.com/mobile-next/mobile-mcp)** `Apache-2.0` `★11.4k` — Mobile MCP: let AI agents drive your iOS and Android apps. MCP server for simulators, emulators and real devices. Works with Claude Code, Codex, Cursor and any MCP client.
 - **[openstatus](https://github.com/openstatusHQ/openstatus)** `AGPL-3.0` `★9.3k` — Open-source status page, incident response and uptime monitoring.
-- **[f-ck_data_brokers](https://github.com/gary23w/f-ck_data_brokers)** `MIT` `★8.5k` — f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.
+- **[f*ck data brokers](https://databrokers.dev/)** `MIT` `Local stdio` — Free local Python/MCP tool that drafts and tracks data-broker opt-out and deletion requests from official registry records, with user review before sending ([source](https://github.com/gary23w/f-ck_data_brokers)).
 - **[osaurus](https://github.com/osaurus-ai/osaurus)** `MIT` `★8.3k` — Own your AI. The open-source agent harness for macOS. Run local or cloud models with persistent memory, skills, tools, and autonomous execution. Built in Swift.
 - **[fast-anything](https://github.com/EL4CTEO/fast-anything)** `Apache-2.0` `★7.6k` — Fix the 5% that's slow. Give it the command that feels slow: it profiles the run, tries changes in a private copy and proves the time saved, with the diff and the memory cost. CLI, MCP server and plugin for...
 - **[unstract](https://github.com/Zipstack/unstract)** `AGPL-3.0` `★7.5k` — LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows.
@@ -540,6 +540,7 @@ graph TD
 - **[cve-mcp-server](https://github.com/mukul975/cve-mcp-server)** `Apache-2.0` `★1.8k` — Production-grade MCP server giving Claude 27 security intelligence tools across 21 APIs — CVE lookup, EPSS scoring, CISA KEV, MITRE ATT&CK, Shodan, VirusTotal, and more.
 - **[code-mode](https://github.com/universal-tool-calling-protocol/code-mode)** `MPL-2.0` `★1.8k` — 🔌 Plug-and-play library to enable agents to call MCP and UTCP tools via code execution.
 - **[Can MCP](https://can.zeeland.studio/mcp)** `Free` `Local-First` — Local-first infinite canvas MCP server that lets AI agents read selected cards, edit notes/documents, and build or arrange visual mind maps and flowcharts on Web and macOS.
+- **[Cublet Cleaner MCP](https://github.com/Undertone0809/Cublet)** `MIT` `macOS` — Open-source local Rust MCP server for macOS disk diagnostics and safe reclamation of Xcode, Docker, and AI tool caches on APFS volumes.
 
 #### Web Search, Scraping & Browser Capture
 - **[Brave Search MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search)** `MIT` `Official` — Real-time web index querying and citation retrieval for grounded research agents.
@@ -627,6 +628,7 @@ graph TD
 - **[Kling AI MCP Server](https://github.com/klingai-tech/claude-plugin)** `MIT` `Hosted MCP` — Official Kling AI remote OAuth 2.1 MCP server for 1080p video, image, Motion Control, and multi-shot storyboard generation.
 - **[Imagera MCP](https://github.com/alexadams6ix/imagera-skills)** `Hosted MCP` `Paid` — Remote MCP server for image, video, voice, and music generation with consistent Character IDs and credit-quoted multi-step media skills.
 - **[Magic Hour MCP](https://github.com/magichourhq/magic-hour-mcp)** `Apache-2.0` `Hosted MCP` — Official Magic Hour MCP server for AI video, image, and audio generation and editing via the Magic Hour API.
+- **[Maestro MCP](https://github.com/AceDataCloud/MaestroMCP)** `MIT` `Hosted MCP` — Produces narrated, captioned video drafts from a brief and reference assets, with task lookup and revision using the original job ID.
 - **[Kite](https://kite.new)** `Hosted MCP` `Freemium` — Agent-first design canvas MCP allowing coding agents to draw editable frames, components, and auto-layouts exportable to Figma or React/Tailwind.
 - **[deed.page](https://deed.page/docs)** `Hosted MCP` `Freemium` — Zero-account Streamable HTTP MCP server with 24 tools to publish, version, and host static sites and HTML artifacts at permanent URLs.
 - **[mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners)** `MIT` `★17.9k` — This open-source curriculum introduces the fundamentals of Model Context Protocol MCP through real-world, cross-language examples in .NET, Java, TypeScript, JavaScript, Rust and Python. Designed for...
