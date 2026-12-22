@@ -409,6 +409,7 @@ graph TD
 - **[ClickHouse Loom](https://github.com/ClickHouse/loom)** `Apache-2.0` `★334` — Self-hosted MCP server that a team's coding agents share: memory linked to code, a code index, document search, decision records and run history. A lesson that names a function or class is flagged when that definition changes in a later indexed commit; a rule about a whole file is flagged only when the file moves or is removed.
 - **[llm-reader](https://github.com/m92vyas/llm-reader)** `MIT` `★320` — Turn Webpage to LLM friendly input text. Similar to Firecrawl and Jina Reader API. Makes RAG, AI web scraping, image & webpage links extraction easy.
 - **[sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)** `MIT` `MCP Server` — MCP server that gives Claude Code, Cursor and Codex agents memory over an existing folder of markdown notes, following wikilinks as a graph in one SQLite file with no LLM API key.
+- **[Memos MCP](https://memos.day/docs/integrations/mcp/)** `Freemium` `Streamable HTTP` — Personal notebook across Web, macOS, and iOS exposing 36 Streamable HTTP MCP tools for Claude, Cursor, and Codex to search, read, create, and tag thoughts, photos, and voice notes.
 
 ### 3.6. Connectivity (Protocols & Standards)
 - **[Model Context Protocol (MCP)](https://modelcontextprotocol.io)** `Open Standard` `Anthropic` — The universal open standard ("USB-C for AI") connecting agents to external data sources, tools, and environments; primary tool contract for Claude Agent SDK and MAF 1.0.
