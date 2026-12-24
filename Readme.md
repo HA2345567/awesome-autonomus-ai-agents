@@ -542,7 +542,7 @@ graph TD
 - **[code-mode](https://github.com/universal-tool-calling-protocol/code-mode)** `MPL-2.0` `★1.8k` — 🔌 Plug-and-play library to enable agents to call MCP and UTCP tools via code execution.
 - **[Can MCP](https://can.zeeland.studio/mcp)** `Free` `Local-First` — Local-first infinite canvas MCP server that lets AI agents read selected cards, edit notes/documents, and build or arrange visual mind maps and flowcharts on Web and macOS.
 - **[Cublet Cleaner MCP](https://github.com/Undertone0809/Cublet)** `MIT` `macOS` — Open-source local Rust MCP server for macOS disk diagnostics and safe reclamation of Xcode, Docker, and AI tool caches on APFS volumes.
-- **[Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp)** `Local MCP` `MIT` — Zero-dependency MIT MCP server (stdio & Streamable HTTP; Official MCP Registry `io.github.Sophon-LLC/sophon-mcp`) for offline PDF redaction & metadata leak auditing with an O(N) `/FlateDecode` stream scanner, OOXML fidelity fixture lookups, and 16-benchmark voice-agent dataset queries.
+- **[Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp)** `Local MCP` `MIT` — Read-only, zero-dependency MIT MCP server (stdio & Streamable HTTP; Official MCP Registry `io.github.Sophon-LLC/sophon-mcp`) for offline auditing of PDF redactions and metadata leaks via an O(N) `/FlateDecode` stream scanner, plus OOXML fidelity fixture and 16-benchmark voice-agent dataset lookups.
 
 #### Web Search, Scraping & Browser Capture
 - **[Brave Search MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search)** `MIT` `Official` — Real-time web index querying and citation retrieval for grounded research agents.
