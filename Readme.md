@@ -1217,6 +1217,7 @@ graph TD
 - **[PhyAgentOS-core](https://github.com/PhyAgentOS/PhyAgentOS-core)** `MIT` `★3k` — PhyAgentOS is a Recursive Self-Improving RSI physical agent operating system that enables agents to recursively self-improve through agentic workflows.
 - **[opendm](https://github.com/dexmal/opendm)** `Apache-2.0` `★2.6k` — An Open-World Foundation Model for General-Purpose Embodied Intelligence.
 - **[VLA-Adapter](https://github.com/OpenHelix-Team/VLA-Adapter)** `MIT` `★2.4k` — VLA-Adapter: An Effective Paradigm for Tiny-Scale Vision-Language-Action Model.
+- **[Elastra](https://github.com/WhymustIhaveaname/elastra)** `MIT` `MuJoCo Simulator` — MuJoCo simulation of elastic surfaces such as mattresses and trampolines, for training robot policies. ([Paper](https://arxiv.org/abs/2611.15112))
 
 ### 6.11. Law, Legal & Compliance
 - **[Harvey AI](https://harvey.ai)** `Commercial` — Legal reasoning agent platform for law firms and corporate legal teams, automating contract analysis, redlining, and research.
