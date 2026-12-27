@@ -1287,6 +1287,7 @@ graph TD
 - **[goclaw](https://github.com/nextlevelbuilder/goclaw)** `Open Source` `★3.7k` — GoClaw - GoClaw is OpenClaw rebuilt in Go — with multi-tenant isolation, 5-layer security, and native concurrency. Deploy AI agent teams at scale without compromising on safety.
 - **[AutoCVE](https://github.com/larlarua/AutoCVE)** `AGPL-3.0` `★1.2k` — Agent-driven automated CVE discovery platform for source code auditing, vulnerability verification, and report generation.
 - **[lxask](https://github.com/arxhr007/lxask)** `MIT` `★319` — Offline Linux command assistant: a 1.5B model on your machine About 1 GB disk, 1 GB RAM, no GPU, ~2 s per answer that checks every command against the man pages and tldr. No cloud, no API key. Rust +...
+- **[Barrion](https://barrion.io/ai-pentesting)** `Commercial` `Agentic Pentesting` — AI agents that pentest web apps and APIs on demand or on a schedule, and check findings against the live app before reporting them. A hosted [MCP server](https://barrion.io/mcp) starts passive scans and reads the results.
 
 ### 6.15. Supply Chain & Autonomous Logistics
 - **[Project44 Movement AI](https://www.project44.com/)** `Commercial` — Autonomous multimodal supply chain agent predicting freight disruptions, rerouting shipments, and mitigating port delays.
