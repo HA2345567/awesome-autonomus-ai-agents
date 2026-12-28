@@ -517,6 +517,7 @@ graph TD
 - **[tyk](https://github.com/TykTechnologies/tyk)** `Open Source` `★10.9k` — Open Source API and AI Gateway supporting REST, GraphQL, TCP, gRPC and MCP Model Context Protocol.
 - **[bifrost](https://github.com/maximhq/bifrost)** `Apache-2.0` `★10.5k` — Open-source, high-performance AI gateway that works as your LLM gateway, MCP gateway and agent gateway. One OpenAI-compatible API for 10,000+ models, with failover, load balancing, semantic caching, virtual...
 - **[AiSOC](https://github.com/beenuar/AiSOC)** `AGPL-3.0` `★9k` — Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0...
+- **[vigil](https://github.com/Vigil-SOC/vigil)** `Apache-2.0` `★890` — Open-source agentic AI SOC with a human on the loop. Agents triage, investigate and hunt over MCP; response actions wait for analyst approval. Markdown workflows, append-only run ledger, local or hosted models.
 - **[mcp-agent](https://github.com/lastmile-ai/mcp-agent)** `Apache-2.0` `★8.6k` — Build effective agents using Model Context Protocol and simple workflow patterns.
 - **[Upsonic](https://github.com/Upsonic/Upsonic)** `MIT` `★8k` — Build autonomous AI agents in Python.
 - **[vapi-network](https://github.com/vAPI-Network/vapi-network)** `Apache-2.0` `★6.6k` — Buyer-controlled client for x402 API payments in USDC on Base.
