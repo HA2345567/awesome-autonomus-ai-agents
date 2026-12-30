@@ -1504,6 +1504,7 @@ graph TD
 - **[Microsoft PyRIT (Python Risk Identification Tool)](https://github.com/Azure/PyRIT)** `MIT` — Open-source automation framework used by AI red teams to assess agent vulnerabilities against adversarial prompts, multi-turn jailbreaks, and sensitive data leakage.
 - **[DeepEval RedTeam Suite](https://github.com/confident-ai/deepeval)** `Apache 2.0` — Synthetic adversarial attack generator probing agent tool calls against OWASP ASI Top 10 vectors.
 - **[Promptfoo RedTeam CLI](https://github.com/promptfoo/promptfoo)** `MIT` — Automated fuzzing tool generating thousands of boundary attacks, indirect prompt injections, and privilege-escalation probes.
+- **[Rook](https://github.com/LambdaTest/rook)** `Commercial` — CLI that generates adversarial scenarios from an agent's code, runs them against the live agent, and scans agent settings, MCP definitions, hooks, and skills.
 - **[strix](https://github.com/usestrix/strix)** `Apache-2.0` `★80.5k` — Open-source AI penetration testing tool to find and fix your app’s vulnerabilities.
 - **[iFixAi](https://github.com/ifixai-ai/iFixAi)** `Apache-2.0` `★47.5k` — Independent Auditing of AI Agents. Run by human or the agent itself, to answer the most crucial question in the AI Agent Economy. Is the agent doing what is supposed to do? With iFixAi you can have this...
 - **[garak](https://github.com/NVIDIA/garak)** `Apache-2.0` `★10.4k` — the LLM vulnerability scanner.
