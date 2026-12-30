@@ -681,6 +681,7 @@ graph TD
 - **[sharp-poly-cli](https://github.com/adityawirawan002/sharp-poly-cli)** `MIT` `Local stdio` `Hosted MCP` — Zero-dependency Polymarket CLOB V2 CLI and 11-tool MCP server for whale cluster scanning, 89-market Polymarket Perps funding and open interest, wallet copy-trading analytics, UMA Optimistic Oracle dispute monitoring, and non-custodial order routing.
 
 #### Sales, GTM, Analytics & Directories
+- **[Altworthy MCP](https://altworthy.com/agents)** `Hosted MCP` `Official` — Find alternatives to Big Tech apps and compare up to four products using dated sources for ownership, pricing and licensing.
 - **[Datacircle](https://datacircle.dev/docs/mcp)** `Hosted MCP` `Free` — Keyless remote Streamable HTTP MCP server for discovering GTM APIs and comparing provider pricing plans.
 - **[Leadsets](https://github.com/leadsets/leadsets-mcp)** `Hosted MCP` `Freemium` — Remote MCP server and REST API that give AI agents B2B people and company data: search people and companies, enrich records, verify work emails, and scrape public company and careers pages (`https://mcp.leadsets.ai`).
 - **[Revenue Scout](https://revenuescout.ai/product/agents)** `Hosted MCP` `Freemium` — Remote Streamable HTTP MCP for reviewing saved leads, inspecting source conversations, and preparing scoped reply drafts.
