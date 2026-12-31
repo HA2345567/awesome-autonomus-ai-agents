@@ -342,6 +342,7 @@ graph TD
 ### 3.4. Agent Sandboxes & Execution Runtimes
 - **[E2B (Code Interpreter Sandboxes)](https://github.com/e2b-dev/E2B)** `Apache 2.0` `22k Stars` — Secure cloud micro-VM sandboxes used by Devin, Cursor, and Perplexity for running agent code safely isolated.
 - **[Daytona](https://github.com/daytonaio/daytona)** `Apache 2.0` — Open-source development environment manager and agent sandbox runtime enabling instant isolated workspace provisioning.
+- **[ChronoVM](https://chronovm.com)** `Commercial` `Free Tier` `MCP` — Bare-metal AMD Zen 5 Linux 6.12 KVM microVM cloud for parallel AI agent swarms with ~12 ms public boot, ~11 ms live RAM+disk Merkle forks, 50 ms 3-way merge, live 32-vCPU scaling, $0/hr idle freeze, and open SDKs/MCP server ([github.com/apenugon/chronovm](https://github.com/apenugon/chronovm)).
 - **[TestMu Embody](https://www.testmuai.com/embody/)** `Commercial` — Macs, Linux VMs, iOS Simulators, Android emulators, and real phones that agents lease by the minute through a hosted MCP server, each wiped after its lease.
 - **[Modal Micro-VM Runtimes](https://modal.com/)** `Commercial` `Serverless GPU` — Serverless infrastructure optimized for ultra-low latency agent sandboxing, code execution, and GPU workloads.
 - **[Fly.io MicroVM Machines](https://fly.io/docs/machines/)** `Commercial` `Global Edge` — Ephemeral micro-VM infrastructure for provisioning isolated, sub-second execution sandboxes across global edge locations.
