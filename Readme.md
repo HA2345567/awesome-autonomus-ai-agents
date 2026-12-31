@@ -683,6 +683,7 @@ graph TD
 - **[AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata)** `MIT` `Hosted MCP` `Free` — Keyless remote Streamable HTTP MCP server (`https://mcp.aikstockdata.com/mcp`) and static JSON/CSV feed for South Korean equities (KOSPI, KOSDAQ, KONEX): previous-day settled FSC closing prices, minute-stamped DART regulatory filings, periodic earnings, and price histories; non-commercial use with attribution (no live quotes or ETFs).
 
 #### Sales, GTM, Analytics & Directories
+- **[Altworthy MCP](https://altworthy.com/agents)** `Hosted MCP` `Official` — Find alternatives to Big Tech apps and compare up to four products using dated sources for ownership, pricing and licensing.
 - **[Datacircle](https://datacircle.dev/docs/mcp)** `Hosted MCP` `Free` — Keyless remote Streamable HTTP MCP server for discovering GTM APIs and comparing provider pricing plans.
 - **[Leadsets](https://github.com/leadsets/leadsets-mcp)** `Hosted MCP` `Freemium` — Remote MCP server and REST API that give AI agents B2B people and company data: search people and companies, enrich records, verify work emails, and scrape public company and careers pages (`https://mcp.leadsets.ai`).
 - **[Revenue Scout](https://revenuescout.ai/product/agents)** `Hosted MCP` `Freemium` — Remote Streamable HTTP MCP for reviewing saved leads, inspecting source conversations, and preparing scoped reply drafts.
