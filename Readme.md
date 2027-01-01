@@ -548,6 +548,7 @@ graph TD
 - **[Can MCP](https://can.zeeland.studio/mcp)** `Free` `Local-First` — Local-first infinite canvas MCP server that lets AI agents read selected cards, edit notes/documents, and build or arrange visual mind maps and flowcharts on Web and macOS.
 - **[Cublet Cleaner MCP](https://github.com/Undertone0809/Cublet)** `MIT` `macOS` — Open-source local Rust MCP server for macOS disk diagnostics and safe reclamation of Xcode, Docker, and AI tool caches on APFS volumes.
 - **[Sophon MCP](https://github.com/Sophon-LLC/sophon-mcp)** `Local MCP` `MIT` — Read-only, zero-dependency MIT MCP server (stdio & Streamable HTTP; Official MCP Registry `io.github.Sophon-LLC/sophon-mcp`) for offline auditing of PDF redactions and metadata leaks via an O(N) `/FlateDecode` stream scanner, plus OOXML fidelity fixture and 16-benchmark voice-agent dataset lookups.
+- **[MOTSELL VPS Catalog MCP](https://github.com/motsell/vps-catalog-mcp)** `MIT` `Local stdio` `Official` — Official read-only Go (go-sdk v1.7.0) stdio MCP server exposing one tool (`find_vps_plans`) to filter live public `motsell.com/catalog.json` KVM NVMe VPS specs and 1/3/6/12-month pricing with no API key, account, or location filter.
 
 #### Web Search, Scraping & Browser Capture
 - **[Brave Search MCP Server](https://github.com/modelcontextprotocol/servers-archived/tree/main/src/brave-search)** `MIT` `Official` — Real-time web index querying and citation retrieval for grounded research agents.
