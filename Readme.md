@@ -731,6 +731,7 @@ graph TD
 - **[aoci-code](https://github.com/aoci-spec/aoci-code)** `Open Source` `★3.3k` — A persistent, Git-versioned map of your whole codebase and database schema that coding agents read before they touch anything. Local-first MCP server + CLI in Go: a governed repository index of code...
 - **[traxy](https://github.com/traxy-ai/traxy-plugin)** - AI GTM engine MCP server (`https://api.traxy.ai/api/v1/mcp`) and agent skills for B2B lead discovery and LinkedIn and email outbound with user approval.
 - **[TxGuard](https://github.com/idioma/txguard)** `MIT` `MCP` `A2A` `x402` — Pre-sign transaction, token honeypot, address, and EIP-712 signature firewall for autonomous Web3 agents across 6 EVM chains + Solana with free EIP-191 signed verdicts and reproducible 14/14 live benchmark (https://txguard.aiutino-sfida.workers.dev).
+- **[Shelf Travel](https://github.com/CYSCYS14/seoulshelf-mcp)** `MIT` `Hosted MCP` `Free` — Hosted read-only Streamable HTTP MCP server (7 tools, no account or API key) for day-by-day trip plans in Korea and 21 other countries with estimated costs and travel times, duty-free and customs rules, and booking links; some booking links are affiliate links, flagged in the tool output. Submitted by the maintainer.
 
 ### 3.9. Agent Identity, Auth & Discovery
 *Cryptographic identity, OAuth 2.1 delegation, Know-Your-Agent (KYA) attestation, and A2A/MCP discovery registries.*
