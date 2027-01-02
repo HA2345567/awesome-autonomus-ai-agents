@@ -414,6 +414,7 @@ graph TD
 - **[sqlite-graph-memory](https://github.com/tonydzi/sqlite-graph-memory)** `MIT` `MCP Server` — MCP server that gives Claude Code, Cursor and Codex agents memory over an existing folder of markdown notes, following wikilinks as a graph in one SQLite file with no LLM API key.
 - **[Memos MCP](https://memos.day/docs/integrations/mcp/)** `Freemium` `Streamable HTTP` — Personal notebook across Web, macOS, and iOS exposing 36 Streamable HTTP MCP tools for Claude, Cursor, and Codex to search, read, create, and tag thoughts, photos, and voice notes.
 - **[Memory Cloud](https://github.com/DomiAi2026/memory-cloud)** `Apache-2.0` `MCP Server` — Cloud memory layer shared across AI Agents such as Claude Code, Codex and Cursor, with a stdio MCP server, CLI and host adapters.
+- **[Mnemoverse Memory](https://github.com/mnemoverse/mcp-memory-server)** `MIT` `MCP Server` — Lets agents save project decisions, trace corrections and recall the current decision across sessions. Agents can share selected notes in a room.
 
 ### 3.6. Connectivity (Protocols & Standards)
 - **[Model Context Protocol (MCP)](https://modelcontextprotocol.io)** `Open Standard` `Anthropic` — The universal open standard ("USB-C for AI") connecting agents to external data sources, tools, and environments; primary tool contract for Claude Agent SDK and MAF 1.0.
